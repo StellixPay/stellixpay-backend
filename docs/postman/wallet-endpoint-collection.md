@@ -4,7 +4,7 @@ This document describes the API endpoints for managing cryptocurrency wallets an
 
 ## Base URL
 
-All endpoints are relative to the base URL: `https://api.paystell.com`
+All endpoints are relative to the base URL: `https://api.stellixpay.com`
 
 ## Authentication
 
@@ -475,6 +475,6 @@ All endpoints follow a consistent error response format:
 
 Set the following variables in your Postman environment:
 
-- `base_url`: API base URL (e.g., `https://api.paystell.com`)
+- `base_url`: API base URL (e.g., `https://api.stellixpay.com`)
 - `jwt_token`: Your JWT authentication token
 - `transaction_id`: Transaction UUID for single transaction requests

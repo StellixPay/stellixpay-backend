@@ -49,7 +49,7 @@ const defaultConfigurations = [
   },
   {
     key: "POSTGRES_DATABASE",
-    value: "paystell",
+    value: "stellixpay",
     type: ConfigurationType.STRING,
     category: ConfigurationCategory.DATABASE,
     description: "PostgreSQL database name",
@@ -211,7 +211,7 @@ const defaultConfigurations = [
   },
   {
     key: "FROM_EMAIL",
-    value: "noreply@paystell.com",
+    value: "noreply@stellixpay.com",
     type: ConfigurationType.STRING,
     category: ConfigurationCategory.EMAIL,
     description: "Default sender email address",
@@ -315,7 +315,7 @@ const defaultConfigurations = [
   // General configurations
   {
     key: "APP_NAME",
-    value: "PayStell",
+    value: "StellixPay",
     type: ConfigurationType.STRING,
     category: ConfigurationCategory.GENERAL,
     description: "Application name",
@@ -423,11 +423,11 @@ async function initializeConfigurations() {
             value = "production";
           }
           if (config.key === "BASE_URL") {
-            value = "https://api.paystell.com";
+            value = "https://api.stellixpay.com";
           }
         } else if (environment === Environment.STAGING) {
           if (config.key === "BASE_URL") {
-            value = "https://staging-api.paystell.com";
+            value = "https://staging-api.stellixpay.com";
           }
           if (config.key === "NODE_ENV") {
             value = "staging";

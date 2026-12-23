@@ -1,7 +1,7 @@
 services:
   backend:
     build: .
-    container_name: paystell-backend
+    container_name: stellixpay-backend
     ports:
       - "4000:4000"
     env_file: .env.docker
@@ -16,25 +16,25 @@ services:
   
   postgres:
     image: postgres:latest
-    container_name: paystell-db
+    container_name: stellixpay-db
     restart: always
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: 1234
-      POSTGRES_DB: paystell
+      POSTGRES_DB: stellixpay
       POSTGRES_HOST_AUTH_METHOD: md5
     ports:
       - "5433:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U postgres -d paystell"]
+      test: ["CMD-SHELL", "pg_isready -U postgres -d stellixpay"]
       interval: 5s
       timeout: 5s
       retries: 5
   pgadmin:
     image: dpage/pgadmin4
-    container_name: paystell-pgadmin
+    container_name: stellixpay-pgadmin
     restart: always
     environment:
       PGADMIN_DEFAULT_EMAIL: admin@admin.com
@@ -45,7 +45,7 @@ services:
       - postgres
   redis:
     image: redis:alpine
-    container_name: paystell-redis
+    container_name: stellixpay-redis
     restart: always
     ports:
       - "6380:6379"

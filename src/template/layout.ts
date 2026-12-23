@@ -54,8 +54,8 @@ export const baseEmailLayout = (
         ${content}
       </div>
       <div class="footer">
-        <p>© ${new Date().getFullYear()} PayStell. All rights reserved.</p>
-        <p>Need help? <a href="mailto:support@paystell.com">Contact Support</a></p>
+        <p>© ${new Date().getFullYear()} StellixPay. All rights reserved.</p>
+        <p>Need help? <a href="mailto:support@stellixpay.com">Contact Support</a></p>
       </div>
     </div>
   </body>

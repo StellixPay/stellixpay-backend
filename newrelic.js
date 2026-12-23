@@ -3,7 +3,7 @@
 require('dotenv').config();
 
 /**
- * New Relic agent configuration for PayStell backend.
+ * New Relic agent configuration for StellixPay backend.
  *
  * See lib/config/default.js in the agent distribution for a more complete
  * description of configuration variables and their potential values.
@@ -12,7 +12,7 @@ exports.config = {
   /**
    * Array of application names.
    */
-  app_name: [process.env.NEW_RELIC_APP_NAME || 'Paystell Backend Monitoring'],
+  app_name: [process.env.NEW_RELIC_APP_NAME || 'StellixPay Backend Monitoring'],
   
   /**
    * Your New Relic license key.
@@ -149,7 +149,7 @@ exports.config = {
    */
   process_host: {
     display_name: process.env.NODE_ENV === 'production' 
-      ? 'paystell-production' 
-      : 'paystell-' + (process.env.NODE_ENV || 'development')
+      ? 'stellixpay-production' 
+      : 'stellixpay-' + (process.env.NODE_ENV || 'development')
   }
 }

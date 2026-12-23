@@ -403,47 +403,47 @@ class MetricsService {
         .replace(/\r/g, "\\r");
 
     // Gauges: CPU, memory
-    push(`# HELP paystell_cpu_percent CPU usage percent`);
-    push(`# TYPE paystell_cpu_percent gauge`);
-    push(`paystell_cpu_percent ${snapshot.system.cpuPercent}`);
+    push(`# HELP stellixpay_cpu_percent CPU usage percent`);
+    push(`# TYPE stellixpay_cpu_percent gauge`);
+    push(`stellixpay_cpu_percent ${snapshot.system.cpuPercent}`);
 
-    push(`# HELP paystell_memory_rss_bytes Resident set size in bytes`);
-    push(`# TYPE paystell_memory_rss_bytes gauge`);
-    push(`paystell_memory_rss_bytes ${snapshot.system.memory.rss}`);
+    push(`# HELP stellixpay_memory_rss_bytes Resident set size in bytes`);
+    push(`# TYPE stellixpay_memory_rss_bytes gauge`);
+    push(`stellixpay_memory_rss_bytes ${snapshot.system.memory.rss}`);
 
-    push(`# HELP paystell_memory_heap_used_bytes Heap used bytes`);
-    push(`# TYPE paystell_memory_heap_used_bytes gauge`);
-    push(`paystell_memory_heap_used_bytes ${snapshot.system.memory.heapUsed}`);
+    push(`# HELP stellixpay_memory_heap_used_bytes Heap used bytes`);
+    push(`# TYPE stellixpay_memory_heap_used_bytes gauge`);
+    push(`stellixpay_memory_heap_used_bytes ${snapshot.system.memory.heapUsed}`);
 
     // External latencies
-    push(`# HELP paystell_db_latency_ms Database query latency in ms`);
-    push(`# TYPE paystell_db_latency_ms gauge`);
-    push(`paystell_db_latency_ms ${snapshot.external.database.latencyMs}`);
+    push(`# HELP stellixpay_db_latency_ms Database query latency in ms`);
+    push(`# TYPE stellixpay_db_latency_ms gauge`);
+    push(`stellixpay_db_latency_ms ${snapshot.external.database.latencyMs}`);
 
-    push(`# HELP paystell_redis_latency_ms Redis ping latency in ms`);
-    push(`# TYPE paystell_redis_latency_ms gauge`);
-    push(`paystell_redis_latency_ms ${snapshot.external.redis.latencyMs}`);
+    push(`# HELP stellixpay_redis_latency_ms Redis ping latency in ms`);
+    push(`# TYPE stellixpay_redis_latency_ms gauge`);
+    push(`stellixpay_redis_latency_ms ${snapshot.external.redis.latencyMs}`);
 
-    push(`# HELP paystell_stellar_latency_ms Stellar Horizon latency in ms`);
-    push(`# TYPE paystell_stellar_latency_ms gauge`);
-    push(`paystell_stellar_latency_ms ${snapshot.external.stellar.latencyMs}`);
+    push(`# HELP stellixpay_stellar_latency_ms Stellar Horizon latency in ms`);
+    push(`# TYPE stellixpay_stellar_latency_ms gauge`);
+    push(`stellixpay_stellar_latency_ms ${snapshot.external.stellar.latencyMs}`);
 
     // Counters per route and latency p95
     push(
-      `# HELP paystell_api_request_total Total API requests by route/method`,
+      `# HELP stellixpay_api_request_total Total API requests by route/method`,
     );
-    push(`# TYPE paystell_api_request_total counter`);
+    push(`# TYPE stellixpay_api_request_total counter`);
     // Additional metric families
-    push(`# HELP paystell_api_error_total Total API errors by route/method`);
-    push(`# TYPE paystell_api_error_total counter`);
+    push(`# HELP stellixpay_api_error_total Total API errors by route/method`);
+    push(`# TYPE stellixpay_api_error_total counter`);
     push(
-      `# HELP paystell_api_latency_ms_p95 95th percentile API latency in ms by route/method`,
+      `# HELP stellixpay_api_latency_ms_p95 95th percentile API latency in ms by route/method`,
     );
-    push(`# TYPE paystell_api_latency_ms_p95 gauge`);
+    push(`# TYPE stellixpay_api_latency_ms_p95 gauge`);
     push(
-      `# HELP paystell_api_latency_ms_avg Average API latency in ms by route/method`,
+      `# HELP stellixpay_api_latency_ms_avg Average API latency in ms by route/method`,
     );
-    push(`# TYPE paystell_api_latency_ms_avg gauge`);
+    push(`# TYPE stellixpay_api_latency_ms_avg gauge`);
 
     for (const [key, data] of Object.entries(snapshot.requests.byRoute)) {
       const spaceIdx = key.indexOf(" ");
@@ -452,22 +452,22 @@ class MetricsService {
       const method = esc(methodRaw);
       const route = esc(routeRaw);
       push(
-        `paystell_api_request_total{route="${route}",method="${method}"} ${data.count}`,
+        `stellixpay_api_request_total{route="${route}",method="${method}"} ${data.count}`,
       );
       push(
-        `paystell_api_error_total{route="${route}",method="${method}"} ${data.errorCount}`,
+        `stellixpay_api_error_total{route="${route}",method="${method}"} ${data.errorCount}`,
       );
       push(
-        `paystell_api_latency_ms_p95{route="${route}",method="${method}"} ${data.p95LatencyMs}`,
+        `stellixpay_api_latency_ms_p95{route="${route}",method="${method}"} ${data.p95LatencyMs}`,
       );
       push(
-        `paystell_api_latency_ms_avg{route="${route}",method="${method}"} ${data.avgLatencyMs}`,
+        `stellixpay_api_latency_ms_avg{route="${route}",method="${method}"} ${data.avgLatencyMs}`,
       );
     }
 
-    push(`# HELP paystell_throughput_rps Requests per second (rolling 60s)`);
-    push(`# TYPE paystell_throughput_rps gauge`);
-    push(`paystell_throughput_rps ${snapshot.requests.throughputRps}`);
+    push(`# HELP stellixpay_throughput_rps Requests per second (rolling 60s)`);
+    push(`# TYPE stellixpay_throughput_rps gauge`);
+    push(`stellixpay_throughput_rps ${snapshot.requests.throughputRps}`);
 
     return lines.join("\n");
   }
@@ -494,7 +494,7 @@ class MetricsService {
       if (recipients.length) {
         await sendEmail({
           to: recipients.join(","),
-          subject: "[PayStell] Monitoring Alert",
+          subject: "[StellixPay] Monitoring Alert",
           html: `<p>${message}</p><p>Time: ${new Date().toISOString()}</p>`,
         });
       }

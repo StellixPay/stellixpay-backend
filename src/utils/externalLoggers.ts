@@ -182,7 +182,7 @@ export const sentryLogger = SentryLogger.getInstance();
  * // Initialize DataDog
  * DatadogLogger.initialize({
  *   apiKey: process.env.DD_API_KEY,
- *   appName: 'paystell-backend',
+ *   appName: 'stellixpay-backend',
  *   env: process.env.NODE_ENV
  * });
  *

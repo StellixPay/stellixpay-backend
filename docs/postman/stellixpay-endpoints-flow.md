@@ -227,7 +227,7 @@ These endpoints provide merchants with sales statistics and reporting capabiliti
 - **Successful Response** (200 OK):
     ```json
     {
-      "qrCode": "otpauth://totp/Paystell:user@example.com?secret=ABCDEFGHIJKLMNOP&issuer=Paystell",
+      "qrCode": "otpauth://totp/StellixPay:user@example.com?secret=ABCDEFGHIJKLMNOP&issuer=StellixPay",
       "secret": "ABCDEFGHIJKLMNOP"
     }
     ```
@@ -445,7 +445,7 @@ These endpoints provide functionality for managing payment links, including crea
     ```json
     {
       "id": "pl_123abc",
-      "url": "https://pay.paystell.com/pl_123abc",
+      "url": "https://pay.stellixpay.com/pl_123abc",
       "amount": 100.00,
       "description": "Product or service description",
       "expiryDate": "2025-03-12T04:02:01.021Z",
@@ -464,7 +464,7 @@ These endpoints provide functionality for managing payment links, including crea
       "paymentLinks": [
         {
           "id": "pl_123abc",
-          "url": "https://pay.paystell.com/pl_123abc",
+          "url": "https://pay.stellixpay.com/pl_123abc",
           "amount": 100.00,
           "description": "Product or service description",
           "status": "active",
@@ -485,7 +485,7 @@ These endpoints provide functionality for managing payment links, including crea
     ```json
     {
       "id": "pl_123abc",
-      "url": "https://pay.paystell.com/pl_123abc",
+      "url": "https://pay.stellixpay.com/pl_123abc",
       "amount": 100.00,
       "description": "Product or service description",
       "status": "active",

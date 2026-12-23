@@ -1,8 +1,8 @@
-# PayStell API Documentation
+# StellixPay API Documentation
 
 ## Overview
 
-The PayStell backend API is now fully documented using OpenAPI 3.0 specification. This documentation provides a comprehensive, interactive reference for all API endpoints, making it easier for developers to understand and integrate with the PayStell platform.
+The StellixPay backend API is now fully documented using OpenAPI 3.0 specification. This documentation provides a comprehensive, interactive reference for all API endpoints, making it easier for developers to understand and integrate with the StellixPay platform.
 
 ## Accessing the Documentation
 
@@ -10,13 +10,13 @@ The PayStell backend API is now fully documented using OpenAPI 3.0 specification
 
 The interactive API documentation is available at:
 - **Development**: `http://localhost:3000/api-docs`
-- **Production**: `https://api.paystell.com/api-docs`
+- **Production**: `https://api.stellixpay.com/api-docs`
 
 ### OpenAPI Specification
 
 The raw OpenAPI specification is available at:
 - **Development**: `http://localhost:3000/api-docs/swagger.json`
-- **Production**: `https://api.paystell.com/api-docs/swagger.json`
+- **Production**: `https://api.stellixpay.com/api-docs/swagger.json`
 
 ## Features
 
