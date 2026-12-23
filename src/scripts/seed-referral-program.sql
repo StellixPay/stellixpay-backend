@@ -11,8 +11,8 @@ INSERT INTO referral_programs (
     max_rewards_per_user,
     total_budget
 ) VALUES (
-    'PayStell Launch Referral Program',
-    'Earn rewards for referring friends to PayStell. Both you and your friend get rewarded!',
+    'StellixPay Launch Referral Program',
+    'Earn rewards for referring friends to StellixPay. Both you and your friend get rewarded!',
     10.00,
     5.00,
     'USD',

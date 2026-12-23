@@ -1,10 +1,10 @@
 # Sales Summary Endpoints Documentation
 
-This document describes the API endpoints for retrieving sales summary data for merchants in the PayStell platform.
+This document describes the API endpoints for retrieving sales summary data for merchants in the StellixPay platform.
 
 ## Base URL
 
-All endpoints are relative to the base URL: `https://api.paystell.com`
+All endpoints are relative to the base URL: `https://api.stellixpay.com`
 
 ## Authentication
 

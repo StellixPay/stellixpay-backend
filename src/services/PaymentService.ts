@@ -47,7 +47,7 @@ export class PaymentService {
   }
 
   getPaymentUrl(paymentId: string): string {
-    return `https://buy.paystell.com/${paymentId}`;
+    return `https://buy.stellixpay.com/${paymentId}`;
   }
 
   async getPaymentById(paymentId: string): Promise<Payment | null> {

@@ -139,7 +139,7 @@ app.use(
   swaggerUi.serve,
   swaggerUi.setup(specs, {
     customCss: ".swagger-ui .topbar { display: none }",
-    customSiteTitle: "PayStell API Documentation",
+    customSiteTitle: "StellixPay API Documentation",
     customfavIcon: "/favicon.ico",
     swaggerOptions: {
       persistAuthorization: true,

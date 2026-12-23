@@ -100,7 +100,7 @@ router.get("/dashboard", (_req, res) => {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PayStell Monitoring Dashboard</title>
+  <title>StellixPay Monitoring Dashboard</title>
   <link rel="preconnect" href="https://fonts.gstatic.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -117,7 +117,7 @@ router.get("/dashboard", (_req, res) => {
 </head>
 <body>
   <header>
-    <h1>PayStell Monitoring Dashboard</h1>
+    <h1>StellixPay Monitoring Dashboard</h1>
     <span id="throughput" class="pill">RPS: --</span>
   </header>
   <div class="grid">

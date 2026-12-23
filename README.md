@@ -1,8 +1,8 @@
-# PayStell Backend 💫
+# StellixPay Backend 💫
 
 > Backend for a payment system for merchants powered by the Stellar network
 
-PayStell Backend is the server-side component of a payment solution that enables merchants to accept payments on the Stellar network easily and securely. It leverages Stellar blockchain capabilities to offer fast, cost-effective, and reliable transactions.
+StellixPay Backend is the server-side component of a payment solution that enables merchants to accept payments on the Stellar network easily and securely. It leverages Stellar blockchain capabilities to offer fast, cost-effective, and reliable transactions.
 
 ## 🚀 Features
 
@@ -22,7 +22,7 @@ PayStell Backend is the server-side component of a payment solution that enables
 ## ⚙️ Project Structure
 
 ```
-paystell-backend/
+stellixpay-backend/
 ├── src/ # Project source code
 │ ├── config/ # Project configurations
 │ ├── controllers/ # Controllers to handle requests
@@ -62,10 +62,10 @@ This project uses manual dependency injection for controllers and services. See 
 
 ```bash
 # Clone the repository
-git clone https://github.com/PayStell/paystell-backend.git
+git clone https://github.com/StellixPay/stellixpay-backend.git
 
 # Install dependencies
-cd paystell-backend
+cd stellixpay-backend
 npm install
 
 # Set up environment variables
@@ -76,7 +76,7 @@ npm start
 
 ## 🔧 Configuration Management
 
-The PayStell backend includes a comprehensive Multi-Environment Configuration Management System:
+The StellixPay backend includes a comprehensive Multi-Environment Configuration Management System:
 
 ### Initialize Configurations
 ```bash
@@ -111,7 +111,7 @@ To import the Postman collection (in .json or .postman_collection format), follo
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please read our [CONTRIBUTING GUIDE](https://github.com/PayStell/paystell-website/blob/main/CONTRIBUTORS_GUIDE.md) before submitting PRs.
+Contributions are welcome! Please read our [CONTRIBUTING GUIDE](https://github.com/StellixPay/stellixpay-website/blob/main/CONTRIBUTORS_GUIDE.md) before submitting PRs.
 
 1. Fork the project
 2. Create your feature branch (`git checkout -b feat/AmazingFeature`)
@@ -125,8 +125,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 💬 Community
 
-- [Telegram](https://t.me/paystelldev)
-- [x.com](https://x.com/paystell)
+- [Telegram](https://t.me/stellixpaydev)
+- [x.com](https://x.com/stellixpay)
 
 ## 🧑‍💻 Authors
 - [MPSxDev](https://github.com/MPSxDev)
@@ -134,6 +134,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## ⭐ Support the Project
 
-If you find PayStell Backend useful, please consider:
+If you find StellixPay Backend useful, please consider:
 - Starring the repository
 - Sharing the project

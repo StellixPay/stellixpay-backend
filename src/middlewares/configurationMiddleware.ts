@@ -149,7 +149,7 @@ export const environmentConfigMiddleware = async (
 
     // Load common configurations
     const commonConfigs = await Promise.all([
-      configurationService.getConfig("APP_NAME", "PayStell"),
+      configurationService.getConfig("APP_NAME", "StellixPay"),
       configurationService.getConfig("APP_VERSION", "1.0.0"),
       configurationService.getConfig("ENVIRONMENT", environment),
     ]);

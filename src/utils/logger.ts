@@ -55,7 +55,7 @@ const logger = winston.createLogger({
     winston.format.timestamp(),
     winston.format.json(),
   ),
-  defaultMeta: { service: "paystell-backend" },
+  defaultMeta: { service: "stellixpay-backend" },
   transports: [
     new winston.transports.File({
       filename: "error.log",

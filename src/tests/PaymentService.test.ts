@@ -85,7 +85,7 @@ describe("PaymentService", () => {
   it("should generate a valid payment URL", () => {
     const paymentId = "abc123";
     const url = paymentService.getPaymentUrl(paymentId);
-    expect(url).toBe(`https://buy.paystell.com/${paymentId}`);
+    expect(url).toBe(`https://buy.stellixpay.com/${paymentId}`);
   });
   it("should change the status of a payment", async () => {
     const mockPayment = {

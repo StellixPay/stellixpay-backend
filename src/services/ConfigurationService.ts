@@ -667,7 +667,7 @@ export class ConfigurationService {
     // Use a KDF with a deterministic salt based on a fixed application salt
     const salt = crypto
       .createHash("sha256")
-      .update("paystell-config-v1")
+      .update("stellixpay-config-v1")
       .digest();
     const key = crypto.scryptSync(this.encryptionKey, salt, 32);
     const cipher = crypto.createCipheriv("aes-256-cbc", key, iv);
@@ -682,7 +682,7 @@ export class ConfigurationService {
     // Use the same salt for decryption
     const salt = crypto
       .createHash("sha256")
-      .update("paystell-config-v1")
+      .update("stellixpay-config-v1")
       .digest();
     const key = crypto.scryptSync(this.encryptionKey, salt, 32);
     const decipher = crypto.createDecipheriv("aes-256-cbc", key, iv);

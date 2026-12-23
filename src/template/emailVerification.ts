@@ -12,7 +12,7 @@ export const verificationEmailTemplate = (
 
   const content = `
     <p>Hi ${email},</p>
-    <p>Thank you for registering with PayStell! Please verify your email address by clicking the button below:</p>
+    <p>Thank you for registering with StellixPay! Please verify your email address by clicking the button below:</p>
     <a href="${verifyUrl}" style="
       display: inline-block;
       margin-top: 20px;
@@ -22,7 +22,7 @@ export const verificationEmailTemplate = (
       text-decoration: none;
       border-radius: 5px;
     ">Verify Email</a>
-    <p>If you did not sign up for PayStell, please ignore this email.</p>
+    <p>If you did not sign up for StellixPay, please ignore this email.</p>
   `;
 
   return baseEmailLayout(header, content);

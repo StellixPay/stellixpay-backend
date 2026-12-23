@@ -14,7 +14,7 @@ export const sendEmail = async (
   const transporter = createTransporter();
 
   const mailOptions = {
-    from: options.from || `"PayStell" <${process.env.SMTP_USER}>`,
+    from: options.from || `"StellixPay" <${process.env.SMTP_USER}>`,
     to: options.to,
     subject: options.subject,
     html: options.html,
