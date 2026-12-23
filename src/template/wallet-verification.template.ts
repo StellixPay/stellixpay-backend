@@ -7,7 +7,7 @@ export const walletVerificationEmailTemplate = (
 ): string => {
   const header = `<h2>Verify Your Stellar Wallet</h2>`;
   const content = `
-    <p>You requested to link the following Stellar wallet to your PayStell account:</p>
+    <p>You requested to link the following Stellar wallet to your StellixPay account:</p>
     <p><strong>${walletAddress}</strong></p>
     <p>Your verification code is:</p>
     <h1 style="text-align: center; font-size: 24px;">${verificationCode}</h1>

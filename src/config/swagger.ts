@@ -4,13 +4,13 @@ const options: swaggerJsdoc.Options = {
   definition: {
     openapi: "3.0.0",
     info: {
-      title: "PayStell API",
+      title: "StellixPay API",
       version: "1.0.0",
       description:
-        "Comprehensive API documentation for the PayStell backend service. This API provides endpoints for user management, payments, wallet verification, merchant operations, and more.",
+        "Comprehensive API documentation for the StellixPay backend service. This API provides endpoints for user management, payments, wallet verification, merchant operations, and more.",
       contact: {
-        name: "PayStell Development Team",
-        email: "dev@paystell.com",
+        name: "StellixPay Development Team",
+        email: "dev@stellixpay.com",
       },
       license: {
         name: "ISC",
@@ -23,7 +23,7 @@ const options: swaggerJsdoc.Options = {
         description: "Development server",
       },
       {
-        url: "https://api.paystell.com",
+        url: "https://api.stellixpay.com",
         description: "Production server",
       },
     ],

@@ -1,8 +1,8 @@
-# Manual Dependency Injection in PayStell Backend
+# Manual Dependency Injection in StellixPay Backend
 
 ## Overview
 
-PayStell backend now uses manual dependency injection (DI) to improve modularity, testability, and maintainability. Instead of services and controllers directly instantiating their dependencies, all dependencies are passed explicitly via constructors. This approach avoids tight coupling and makes unit testing easier.
+StellixPay backend now uses manual dependency injection (DI) to improve modularity, testability, and maintainability. Instead of services and controllers directly instantiating their dependencies, all dependencies are passed explicitly via constructors. This approach avoids tight coupling and makes unit testing easier.
 
 ## How It Works
 

@@ -14,7 +14,7 @@ export const sendWalletVerificationEmail = async (
   walletAddress: string,
 ): Promise<void> => {
   const token = generateVerificationToken(walletAddress);
-  const verifyUrl = `https://paystell.com/verify-wallet?token=${token}`;
+  const verifyUrl = `https://stellixpay.com/verify-wallet?token=${token}`;
 
   const emailBody = walletVerificationEmailTemplate(
     verificationCode,

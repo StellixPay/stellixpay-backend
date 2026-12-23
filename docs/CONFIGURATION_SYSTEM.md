@@ -2,7 +2,7 @@
 
 ## Overview
 
-The PayStell backend now includes a comprehensive Multi-Environment Configuration Management System that provides centralized configuration management, feature flags, and dynamic configuration updates across different environments (development, staging, production).
+The StellixPay backend now includes a comprehensive Multi-Environment Configuration Management System that provides centralized configuration management, feature flags, and dynamic configuration updates across different environments (development, staging, production).
 
 ## Features
 
