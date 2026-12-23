@@ -33,6 +33,7 @@ import metricsRoutes from "./routes/metrics.routes";
 import { globalRateLimiter } from "./middlewares/globalRateLimiter.middleware";
 import { validateIpAddress } from "./middlewares/ipValidation.middleware";
 import { requestLogger } from "./middlewares/requestLogger.middleware";
+import { requestIdMiddleware } from "./middlewares/requestId.middleware";
 
 // Service imports
 import RateLimitMonitoringService from "./services/rateLimitMonitoring.service";
@@ -56,6 +57,7 @@ const app = express();
 // Apply middleware
 // Apply global middlewares
 app.use(cookieParser());
+app.use(requestIdMiddleware);
 app.use(morgan("dev"));
 
 // CORS configuration
