@@ -1,4 +1,5 @@
 import { Router } from "express";
+import { version as packageVersion } from "../../package.json";
 import AppDataSource from "../config/db";
 import { redisClient } from "../config/redisConfig";
 import stellarConfig from "../config/stellarConfig";
@@ -47,6 +48,28 @@ router.get("/", (req, res) => {
   res.status(200).json({
     status: "ok",
     message: "Server is running",
+    timestamp: new Date().toISOString(),
+  });
+});
+
+/**
+ * @swagger
+ * /health/version:
+ *   get:
+ *     summary: Build version information
+ *     description: Returns the running service version, runtime, and environment
+ *     tags: [Health]
+ *     responses:
+ *       200:
+ *         description: Version metadata
+ */
+router.get("/version", (_req, res) => {
+  res.status(200).json({
+    name: "stellixpay-backend",
+    version: packageVersion,
+    nodeVersion: process.version,
+    environment: process.env.NODE_ENV ?? "development",
+    uptimeSeconds: Math.floor(process.uptime()),
     timestamp: new Date().toISOString(),
   });
 });
