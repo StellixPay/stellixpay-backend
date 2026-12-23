@@ -91,4 +91,18 @@ describe("Health Check Endpoints", () => {
       expect(response.body.dependencies.stellar).toBe("FAIL");
     });
   });
+
+  describe("GET /health/version", () => {
+    it("should return build version metadata", async () => {
+      const response = await request(app).get("/health/version");
+
+      expect(response.status).toBe(200);
+      expect(response.body.name).toBe("stellixpay-backend");
+      expect(response.body).toHaveProperty("version");
+      expect(response.body).toHaveProperty("nodeVersion");
+      expect(response.body).toHaveProperty("environment");
+      expect(response.body).toHaveProperty("uptimeSeconds");
+      expect(response.body).toHaveProperty("timestamp");
+    });
+  });
 });
